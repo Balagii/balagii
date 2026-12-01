@@ -1,65 +1,48 @@
-# Hi there, I'm Balazs Szemes! 👋
+# Hi, I'm Balazs Szemes 👋
 
-## 🚀 Full-Stack Software Engineer
+I'm a full-stack software engineer working across **Angular/TypeScript and Python**, alongside **C# and AWS CDK**. My work spans frontend architecture, backend services and a broad range of AWS infrastructure, automation and operational troubleshooting.
 
-Welcome to my GitHub profile! I'm a passionate full-stack developer with expertise in modern web technologies and a proven track record of building robust, scalable applications.
+My background includes web and desktop applications, systems integration, cloud infrastructure and test automation. I enjoy working across application and infrastructure boundaries, understanding how the pieces fit together and solving problems throughout the stack.
 
-### 🎯 About Me
-- 🔭 Currently building web-based investment tracking tools using **Angular 2+** and **.NET Core**
-- 🎓 Master of Software Engineering from **Brandeis University**
-- 🌍 Multilingual: English, Hungarian, Spanish
+## How I work
 
----
+AI-assisted development has expanded the breadth of engineering work I can take on. I use **Claude Code** with persistent project context, technical planning and iterative implementation to work across technologies and repositories.
 
-## 🛠️ Tech Stack
+I review implementation and test plans, examine generated code, and validate changes against requirements. Code review, meaningful tests and engineering judgment remain central to that process.
 
-| **Current Expertise** | **Additional Technologies** |
-|:----------------------|:----------------------------|
-| <pre>🌐 Frontend:  Angular 17+ • TypeScript<br/>              JavaScript • HTML5 • CSS3<br/><br/>⚙️ Backend:   .NET Core • EF Core 8 • SignalR • C#</br><br/>🗄️ Database:  SQL Server • Azure Managed Instances<br/><br/>☁️ Cloud:     Azure (App Services, Hosting, Databases)<br/><br/>🔧 DevOps:    Git • Azure DevOps • TFS<br/>              CI/CD Pipelines • IIS<br/></pre> | <pre>🔨 Backend:    PHP • Django REST • Apache<br/>               ASP/Visual Basic<br/>🎨 Frontend:   jQuery • Angular 7+ <br/>💻 Desktop:    WinForms • WPF • MVVM • VB6<br/>📊 Database:   MySQL • PostgreSQL • MongoDB<br/>               Oracle • MS Access<br/>🐍 Languages:  Python • Java • C<br/>               Visual C++ • Perl • Bash<br/>🧰 Tools:      Swagger/OpenAPI • XSLT • Jenkins<br/>               MATLAB • R<br/>🎨 Design:     Adobe Photoshop • Illustrator</pre> |
+## Technologies
 
----
+**Current work:**
 
-## 💼 Professional Experience
+- **Frontend:** Angular, TypeScript, native federation
+- **Application development:** Python, C#, .NET
+- **Cloud and infrastructure:** AWS, AWS CDK, Lambda, DynamoDB, IAM roles and permissions, reverse proxies, deployment and troubleshooting
 
-**🎯 Full-Stack Application Developer, Associate Director** | *Harvard Management Company*
-- Building investment tracking tools with Angular 17 and .NET Core
-- Managing Azure infrastructure and CI/CD pipelines
-- Mentoring junior developers and proposing technology updates
+**Broader experience:**
 
-**🔧 Principal Software Engineer** | *Postea Inc.*
-- Designed web frontends for QubeVu shipment dimensioning devices
-- Developed Windows desktop applications and SDKs
-- Built QA automation and IoT integrations
+- **Web:** JavaScript, HTML, CSS, Entity Framework Core, SignalR, Django REST, PHP, jQuery, ASP/Visual Basic
+- **Data:** SQL Server, PostgreSQL, MySQL, MongoDB, Oracle, Microsoft Access
+- **Cloud and delivery:** Azure, Azure SQL Managed Instance, Azure DevOps, Git, CI/CD, Jenkins, TFS, IIS, Apache, VMware
+- **Desktop:** WinForms, WPF, MVVM, VB6
+- **Additional languages and tools:** Java, C, Visual C++, Perl, Bash, Swagger/OpenAPI, XSLT, MATLAB, R, Photoshop, Illustrator
 
-**🛡️ Software Engineer** | *HID Global*
-- Developed next-generation visitor management systems
-- Created integrations with 30+ access control systems
-- Maintained VMware virtualization infrastructure
+## Professional background
 
-...more
+- **Harvard Management Company:** Full-stack application development, cloud infrastructure, CI/CD and developer mentoring
+- **Postea:** Web interfaces for shipment dimensioning devices, Windows applications, SDKs, QA automation and IoT integrations
+- **HID Global:** Visitor management software and access control integrations
 
----
+## Public project
 
-## 🎓 Education & Achievements
+[**Spotify Library Manager**](https://github.com/Balagii/spotify-search) — a Python command-line tool for syncing Spotify library metadata, searching locally and finding duplicate tracks across playlists.
 
-- **🎓 Master of Software Engineering** - Brandeis University
-- **🔬 PhD Coursework** - Center for Complex Systems and Brain Sciences, FAU
-- **📊 Bachelor of Science** - Computer Information Systems & General Management (Dual Degree), FAU
-- **🏆 Best Concept Award** - AT&T Entertainment Hackathon, Berklee College of Music
+## Education and interests
 
----
+- Master of Software Engineering — Brandeis University
+- PhD coursework — Center for Complex Systems and Brain Sciences, Florida Atlantic University
+- Bachelor of Science — Computer Information Systems & General Management (Dual Degree), Florida Atlantic University
+- Best Concept Award — AT&T Entertainment Hackathon at Berklee College of Music
+- Previously taught university physics labs and statistics, and created scientific illustrations for research publications
+- Languages: English, Hungarian and Spanish
 
-## 📫 Let's Connect!
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/balazsszemes1/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Balagii)
-
----
-
-### 💭 Fun Facts
-- 🎵 Best Concept winner at hackathon at Berklee College of Music
-- 🌐 Taught physics labs and statistics at university level
-- 🎨 Created scientific illustrations for research publications
-- 🖥️ Experience spans from desktop apps to cloud infrastructure
-
-*"Building robust applications and mentoring the next generation of developers"*
+[Connect on LinkedIn](https://www.linkedin.com/in/balazsszemes1/)
